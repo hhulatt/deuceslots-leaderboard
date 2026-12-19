@@ -15,23 +15,23 @@
     20
   ],
   "boardSize": 25,
-  "totalWagered": 12509.14,
+  "totalWagered": 14042.77,
   "playerCount": 7,
-  "cacheUpdatedAt": "2026-12-18 05:00:22",
-  "updatedAt": "2026-12-18T05:00:22.258Z",
+  "cacheUpdatedAt": "2026-12-19 01:58:54",
+  "updatedAt": "2026-12-19T01:58:54.201Z",
   "entries": [
     {
       "rank": 1,
       "masked": "an******24",
       "hash": "1ee17c107dd8000b",
-      "wagered": 9706.75,
+      "wagered": 10882.29,
       "prize": 100
     },
     {
       "rank": 2,
       "masked": "cl**********24",
       "hash": "6899ac6d3b581ab8",
-      "wagered": 2381.16,
+      "wagered": 2739.25,
       "prize": 60
     },
     {
